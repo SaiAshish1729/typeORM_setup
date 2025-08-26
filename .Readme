@@ -1,0 +1,5 @@
+ npm i express typeorm reflect-metadata pg
+
+  npm i --save-dev  @types/express
+
+npx tsc --init
